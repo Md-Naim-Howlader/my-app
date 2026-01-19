@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  reactStrictMode: true,
+  images: {
+    domains: ["asmishop.com"], // এখানে host অ্যাড করলাম
+  },
 };
-
 export default nextConfig;

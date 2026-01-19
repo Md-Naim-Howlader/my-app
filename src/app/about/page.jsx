@@ -1,6 +1,6 @@
 import React from "react";
 
-export default function About() {
+export default async function About() {
   return (
     <div>
       <div className="container mx-auto">
